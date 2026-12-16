@@ -167,6 +167,14 @@ Parameters: $S_0 = 100$, $K = 100$, $r = 5\%$, $\sigma = 20\%$, $T = 1$ year, $N
 
 ---
 
+
+## 👥 Project Contributors
+
+This project was collaboratively developed as part of
+an academic project in Quantitative Finance.
+
+- [Sayan Goswami](https://github.com/sayan369369)
+- [Sovan Pal](https://github.com/sovanpal7319-gif)
 ## ⚠️ Disclaimer
 
 - Simulated prices are **NOT** predictions of future market prices.
